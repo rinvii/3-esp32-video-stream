@@ -1,0 +1,11 @@
+CompileFlags:
+  Remove:
+    - -m*
+    - -f*
+  Add:
+    - --target=xtensa-esp32-elf
+    - -U__APPLE__
+    - -D_LIBCPP_HAS_NO_THREADS
+    - -I/Users/ronniedelossantos/.platformio/packages/framework-arduinoespressif32/cores/esp32
+    - -I/Users/ronniedelossantos/.platformio/packages/framework-arduinoespressif32/tools/sdk/include/config
+    - -Wno-unknown-warning-option
